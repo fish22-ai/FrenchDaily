@@ -182,9 +182,12 @@
     },
     "2026-12-05": {
       "done": true
+    },
+    "2026-12-07": {
+      "done": true
     }
   },
-  "current_streak": 2,
+  "current_streak": 1,
   "longest_streak": 26,
-  "total_days": 61
+  "total_days": 62
 }
