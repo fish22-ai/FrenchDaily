@@ -1,0 +1,411 @@
+{
+  "date": "2026-12-09",
+  "mode": "llm",
+  "theme": "voyage",
+  "passages": [
+    {
+      "id": "p1",
+      "title_fr": "Cinq phrases pour aujourd'hui",
+      "title_zh": "今天的五句法语",
+      "source": "AI Generated",
+      "source_url": "",
+      "duration_min": 1,
+      "audio_dir": "audio/2026-12-09",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Quand j'aurai le temps, je lirai ce roman que tu m'as conseillé.",
+          "translation": "等我有时间，我就读你推荐的那本小说。",
+          "difficulty": "B1",
+          "grammar_note": "quand + 简单将来时，主句也用将来时——法语在时间状语从句里也用将来时，不像中文说「等我有空」。",
+          "grammar_notes": {
+            "aurai": "avoir 的简单将来时 je 形式：j'aurai",
+            "que": "que 引导关系从句，修饰 ce roman"
+          },
+          "grammar_lessons": [
+            {
+              "t": "avoir（有（复合过去时的头号助动词））的简单将来时变位",
+              "conj": {
+                "v": "avoir",
+                "t": "futur"
+              },
+              "b": "绝大多数动词的复合过去时都用 avoir 当助动词。"
+            },
+            {
+              "t": "lire（读；阅读）的简单将来时变位",
+              "conj": {
+                "v": "lire",
+                "t": "futur"
+              },
+              "b": "单数词根读 /li/，复数读 /liz/（lisons、lisent）；将来时整根换成 lir-。"
+            }
+          ],
+          "words": [
+            {
+              "w": "Quand",
+              "pos": "conj",
+              "def": "当……时",
+              "ipa": "/kɑ̃/",
+              "example": "Quand il arrive, nous partons."
+            },
+            {
+              "w": "le",
+              "pos": "det",
+              "def": "定冠词：这／那（阳性单数）",
+              "ipa": "/lə/",
+              "example": "Le livre est intéressant."
+            },
+            {
+              "w": "temps",
+              "pos": "nm",
+              "def": "时间；（天气意义上的）天气",
+              "ipa": "/tɑ̃/",
+              "example": "Je n'ai pas le temps."
+            },
+            {
+              "w": "je",
+              "pos": "pron",
+              "def": "我",
+              "ipa": "/ʒə/",
+              "example": "Je parle un peu français."
+            },
+            {
+              "w": "ce",
+              "pos": "adj",
+              "def": "这个／那个（阳性单数指示形容词）",
+              "ipa": "/sə/",
+              "example": "ce livre"
+            },
+            {
+              "w": "roman",
+              "pos": "nm",
+              "def": "小说",
+              "ipa": "/ʁɔ.mɑ̃/",
+              "example": ""
+            },
+            {
+              "w": "que",
+              "pos": "conj",
+              "def": "引导从句的 que；仅、只",
+              "ipa": "/kə/",
+              "example": "Je ne veux que dormir."
+            },
+            {
+              "w": "tu",
+              "pos": "pron",
+              "def": "你（主语代词，用于熟人之间）",
+              "ipa": "/ty/",
+              "example": "Tu parles français ?"
+            },
+            {
+              "w": "conseillé",
+              "pos": "v",
+              "def": "（conseiller 的过去分词）建议",
+              "ipa": "/kɔ̃sɛje/",
+              "example": ""
+            }
+          ],
+          "audio_file": "audio/2026-12-09/s1.mp3"
+        },
+        {
+          "id": "s2",
+          "text": "On se retrouve devant le musée à trois heures.",
+          "translation": "我们三点在博物馆前碰面。",
+          "difficulty": "A2",
+          "grammar_note": "se retrouver 表示「（约好）碰面」，是自反动词。",
+          "grammar_notes": {
+            "retrouve": "se retrouver 的第一人称式；on 代替 nous",
+            "devant": "devant 在…前面（空间），区别于 avant 在…之前（时间）"
+          },
+          "grammar_lessons": [],
+          "words": [
+            {
+              "w": "On",
+              "pos": "pron",
+              "def": "人们；我们；有人",
+              "ipa": "/ɔ̃/",
+              "example": ""
+            },
+            {
+              "w": "se",
+              "pos": "pron",
+              "def": "自己；互相",
+              "ipa": "/sə/",
+              "example": ""
+            },
+            {
+              "w": "retrouve",
+              "pos": "v",
+              "def": "（retrouver 的现在时）找回",
+              "ipa": "/ʁə.tʁuv/",
+              "example": ""
+            },
+            {
+              "w": "devant",
+              "pos": "prep",
+              "def": "在…前面；面对",
+              "ipa": "/dəvɑ̃/",
+              "example": ""
+            },
+            {
+              "w": "le",
+              "pos": "det",
+              "def": "定冠词：这／那（阳性单数）",
+              "ipa": "/lə/",
+              "example": "Le livre est intéressant."
+            },
+            {
+              "w": "musée",
+              "pos": "nm",
+              "def": "博物馆",
+              "ipa": "/my.ze/",
+              "example": "Le musée du Louvre."
+            },
+            {
+              "w": "à",
+              "pos": "prep",
+              "def": "到、在（接地点或时间）",
+              "ipa": "/a/",
+              "example": "Je vais à Paris."
+            },
+            {
+              "w": "trois",
+              "pos": "num",
+              "def": "三（3）；词尾 -s 在元音前连诵读 /z/",
+              "ipa": "/tʁwa/",
+              "example": "trois amis"
+            },
+            {
+              "w": "heures",
+              "pos": "nf",
+              "def": "小时、钟点（heure 的复数）",
+              "ipa": "/œʁ/",
+              "example": "Il est huit heures."
+            }
+          ],
+          "audio_file": "audio/2026-12-09/s2.mp3"
+        },
+        {
+          "id": "s3",
+          "text": "Depuis deux ans, j'apprends le français tout seul.",
+          "translation": "两年来我一直在自学法语。",
+          "difficulty": "A2",
+          "grammar_note": "depuis + 时间段，动词用现在时，表示从过去持续到现在——中文说「两年了」，法语不换时态。",
+          "grammar_notes": {
+            "depuis": "depuis 后接时间段或起点，动词用现在时",
+            "seul": "tout seul 独自，强调没有别人帮忙"
+          },
+          "grammar_lessons": [
+            {
+              "t": "apprendre（学；学会）的现在时变位",
+              "conj": {
+                "v": "apprendre",
+                "t": "present"
+              },
+              "b": "和 prendre 同族，词根、变位套路完全一样：apprendre / comprendre / reprendre。"
+            }
+          ],
+          "words": [
+            {
+              "w": "Depuis",
+              "pos": "prep",
+              "def": "自从；从...以来",
+              "ipa": "/dəpɥi/",
+              "example": ""
+            },
+            {
+              "w": "ans",
+              "pos": "nm",
+              "def": "（an 的复数）年；岁",
+              "ipa": "/ɑ̃/",
+              "example": ""
+            },
+            {
+              "w": "j'apprends",
+              "pos": "v",
+              "def": "apprendre（学）的现在时 je 形式",
+              "ipa": "/a.pʁɑ̃/",
+              "example": "J'apprends le français tous les jours."
+            },
+            {
+              "w": "le",
+              "pos": "det",
+              "def": "定冠词：这／那（阳性单数）",
+              "ipa": "/lə/",
+              "example": "Le livre est intéressant."
+            },
+            {
+              "w": "français",
+              "pos": "nm",
+              "def": "法语；法国的（阳性）",
+              "ipa": "/fʁɑ̃.sɛ/",
+              "example": "Le français est une belle langue."
+            },
+            {
+              "w": "tout",
+              "pos": "adj",
+              "def": "所有的",
+              "ipa": "/tu/",
+              "example": "Tous les enfants."
+            },
+            {
+              "w": "seul",
+              "pos": "adj",
+              "def": "独自的",
+              "ipa": "/sœl/",
+              "example": "Je suis seul ici."
+            }
+          ],
+          "audio_file": "audio/2026-12-09/s3.mp3"
+        },
+        {
+          "id": "s4",
+          "text": "Je ne parle pas très bien français.",
+          "translation": "我法语说得不太好。",
+          "difficulty": "A1",
+          "grammar_note": "否定用 ne ... pas 把变位动词夹在中间：je ne parle pas。",
+          "grammar_notes": {
+            "parle": "parler（说）的第一人称；否定要把 ne/pas 夹住它",
+            "très": "très 修饰 bien；「说得好」是 parler bien"
+          },
+          "grammar_lessons": [
+            {
+              "t": "parler（说话；讲（parler français 讲法语））的现在时变位",
+              "conj": {
+                "v": "parler",
+                "t": "present"
+              },
+              "b": ""
+            }
+          ],
+          "words": [
+            {
+              "w": "Je",
+              "pos": "pron",
+              "def": "我",
+              "ipa": "/ʒə/",
+              "example": "Je parle un peu français."
+            },
+            {
+              "w": "ne",
+              "pos": "adv",
+              "def": "不（否定词，与 pas 连用）",
+              "ipa": "/nə/",
+              "example": "Je ne sais pas."
+            },
+            {
+              "w": "pas",
+              "pos": "adv",
+              "def": "不，没有（否定一部分）",
+              "ipa": "/pa/",
+              "example": "Pas de problème."
+            },
+            {
+              "w": "très",
+              "pos": "adv",
+              "def": "非常",
+              "ipa": "/tʁɛ/",
+              "example": "Très bien !"
+            },
+            {
+              "w": "bien",
+              "pos": "adv",
+              "def": "好地、确实",
+              "ipa": "/bjɛ̃/",
+              "example": "Je parle bien français."
+            },
+            {
+              "w": "français",
+              "pos": "nm",
+              "def": "法语；法国的（阳性）",
+              "ipa": "/fʁɑ̃.sɛ/",
+              "example": "Le français est une belle langue."
+            }
+          ],
+          "audio_file": "audio/2026-12-09/s4.mp3"
+        },
+        {
+          "id": "s5",
+          "text": "Il faut que je finisse ce travail avant midi.",
+          "translation": "我必须在中午前完成这项工作。",
+          "difficulty": "B1",
+          "grammar_note": "il faut que 后面必须用虚拟式：je finisse（不是 je finis）。",
+          "grammar_notes": {
+            "finisse": "il faut que 引出虚拟式：finir → je finisse",
+            "avant": "avant + 时间点 = 在…之前；avant de + 动词原形"
+          },
+          "grammar_lessons": [
+            {
+              "t": "falloir（必须（只有无人称的 il faut））的现在时变位",
+              "conj": {
+                "v": "falloir",
+                "t": "present"
+              },
+              "b": "il faut + 动词原形 = 必须做某事；il faut que + 虚拟式。"
+            },
+            {
+              "t": "finir（结束；完成）的虚拟式现在时变位",
+              "conj": {
+                "v": "finir",
+                "t": "subjonctif"
+              },
+              "b": "第二组（-ir）的样板：复数加 -iss-（nous finissons）。"
+            }
+          ],
+          "words": [
+            {
+              "w": "Il",
+              "pos": "pron",
+              "def": "他；也用作无人称主语（天气、时间等）",
+              "ipa": "/il/",
+              "example": "Il pleut depuis ce matin."
+            },
+            {
+              "w": "que",
+              "pos": "conj",
+              "def": "引导从句的 que；仅、只",
+              "ipa": "/kə/",
+              "example": "Je ne veux que dormir."
+            },
+            {
+              "w": "je",
+              "pos": "pron",
+              "def": "我",
+              "ipa": "/ʒə/",
+              "example": "Je parle un peu français."
+            },
+            {
+              "w": "ce",
+              "pos": "adj",
+              "def": "这个／那个（阳性单数指示形容词）",
+              "ipa": "/sə/",
+              "example": "ce livre"
+            },
+            {
+              "w": "travail",
+              "pos": "nm",
+              "def": "工作",
+              "ipa": "/tʁa.vaj/",
+              "example": "Je suis au travail."
+            },
+            {
+              "w": "avant",
+              "pos": "prep",
+              "def": "在……之前；avant que + 虚拟式",
+              "ipa": "/a.vɑ̃/",
+              "example": "avant que tu partes"
+            },
+            {
+              "w": "midi",
+              "pos": "nm",
+              "def": "正午",
+              "ipa": "/mi.di/",
+              "example": "Il est midi."
+            }
+          ],
+          "audio_file": "audio/2026-12-09/s5.mp3"
+        }
+      ]
+    }
+  ]
+}
